@@ -29,7 +29,7 @@ project:
   license: "Apache-2.0"
 
 classification:
-  arxiv: [cs.IT, math.CO]
+  arxiv: [math.FA, cs.IT]
   msc2020: [94A12, 42C15, 05E30, 52C10, 15A60]
 
 sources:
