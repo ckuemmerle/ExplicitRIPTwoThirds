@@ -30,8 +30,8 @@ project:
   license: "Apache-2.0"
 
 classification:
-  arxiv: [math.FA, cs.IT]
-  msc2020: [94A12, 42C15, 05E30, 52C10, 15A60]
+  arxiv: ["math.FA", "cs.IT"]
+  msc2020: ["94A12", "42C15", "05E30", "52C10", "15A60"]
 
 sources:
   - title: "Explicit restricted isometries with k = m^{2/3-o(1)}"
