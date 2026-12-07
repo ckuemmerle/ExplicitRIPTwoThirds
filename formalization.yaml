@@ -24,6 +24,7 @@ project:
     barrier. Every numbered theorem, lemma and proposition of the paper is proved in the development.
   authors:
     - "Christian Kümmerle"
+    - "Dustin G. Mixon"
   responsible_maintainers:
     - "Christian Kümmerle"
   license: "Apache-2.0"
